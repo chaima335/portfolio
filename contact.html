@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacter Chaima Ajmi.">
+  <title>Contact — Chaima Ajmi</title>
+
+  <!-- Polices Google Fonts : Playfair Display (titres) et Poppins (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ========== EN-TÊTE : logo + navigation ========== -->
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="index.html" class="logo">
+        <span class="logo-flower">✿</span> Chaima Ajmi
+      </a>
+
+      <!-- Bouton du menu, visible seulement sur téléphone -->
+      <button class="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="education.html">Formation</a></li>
+          <li><a href="skills.html">Compétences</a></li>
+          <li><a href="experience.html">Expériences</a></li>
+          <li><a href="events.html">Événements</a></li>
+          <li><a href="projects.html">Projets</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="CV.html">CV</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ========== TITRE DE LA PAGE ========== -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Une question ou un projet ? N'hésitez pas à m'écrire.</p>
+      </div>
+    </section>
+
+
+    <section class="section">
+      <div class="container contact-layout">
+
+        <!-- ========== COORDONNÉES ========== -->
+        <aside class="contact-info">
+          <div class="info-card">
+            <h3>E-mail</h3>
+            <p><a href="mailto:ajmichaima83@gmail.com">ajmichaima83@gmail.com</a></p>
+          </div>
+          <div class="info-card">
+            <h3>Téléphone</h3>
+            <p><a href="tel:+21694566102">+216 94 566 102</a></p>
+          </div>
+          <div class="info-card">
+            <h3>Localisation</h3>
+            <p>Sfax, Tunisie</p>
+          </div>
+        </aside>
+
+        <!-- ========== FORMULAIRE ========== -->
+        <div class="contact-form">
+          <h2>Envoyer un message</h2>
+
+          <!-- Message de succès ou d'erreur (rempli par contact.js) -->
+          <div id="form-message" class="form-message" hidden></div>
+
+          <!-- novalidate : on désactive la vérification du navigateur pour utiliser la nôtre en JavaScript -->
+          <form id="contact-form" novalidate>
+
+            <div class="form-group">
+              <label for="name">Nom *</label>
+              <input type="text" id="name" placeholder="Votre nom">
+              <p class="error-text" id="name-error"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" placeholder="exemple@gmail.com">
+              <p class="error-text" id="email-error"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Sujet *</label>
+              <input type="text" id="subject" placeholder="Le sujet de votre message">
+              <p class="error-text" id="subject-error"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" placeholder="Votre message"></textarea>
+              <p class="error-text" id="message-error"></p>
+            </div>
+
+            <button type="submit" class="btn">Envoyer</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <div>
+        <p class="footer-name"><span class="logo-flower">✿</span> Chaima Ajmi</p>
+        <p>Élève ingénieure en Génie Informatique — IIT Sfax</p>
+      </div>
+
+      <div>
+        <p><a href="mailto:ajmichaima83@gmail.com">ajmichaima83@gmail.com</a></p>
+        <p><a href="tel:+21694566102">+216 94 566 102</a></p>
+        <p>Sfax, Tunisie</p>
+      </div>
+
+    </div>
+
+    <p class="footer-copy">© 2026 Chaima Ajmi — Projet Programmation Web I</p>
+  </footer>
+
+  <!-- JavaScript : main.js sert à toutes les pages (menu sur téléphone) -->
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projets de développement, UI/UX Design et design graphique de Chaima Ajmi.">
+  <title>Projets — Chaima Ajmi</title>
+
+  <!-- Polices Google Fonts : Playfair Display (titres) et Poppins (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ========== EN-TÊTE : logo + navigation ========== -->
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="index.html" class="logo">
+        <span class="logo-flower">✿</span> Chaima Ajmi
+      </a>
+
+      <!-- Bouton du menu, visible seulement sur téléphone -->
+      <button class="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="education.html">Formation</a></li>
+          <li><a href="skills.html">Compétences</a></li>
+          <li><a href="experience.html">Expériences</a></li>
+          <li><a href="events.html">Événements</a></li>
+          <li><a href="projects.html" class="active">Projets</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="CV.html">CV</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ========== TITRE DE LA PAGE ========== -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Projets</h1>
+        <p>Mes projets de développement, mes créations UI/UX Design et mes réalisations en design graphique.</p>
+      </div>
+    </section>
+
+
+    <section class="section">
+      <div class="container">
+
+        <!-- ========== BOUTONS DE FILTRE ==========
+             data-category indique la catégorie affichée par chaque bouton.
+             Le code du filtre se trouve dans js/main.js. -->
+        <div class="filters">
+          <button class="filter-button active" data-category="all">Tous</button>
+          <button class="filter-button" data-category="dev">Développement</button>
+          <button class="filter-button" data-category="uiux">UI/UX Design</button>
+          <button class="filter-button" data-category="graphic">Design Graphique</button>
+        </div>
+
+
+        <!-- ========== A. DÉVELOPPEMENT & APPLICATIONS ========== -->
+        <section class="project-category" data-category="dev">
+          <h2 class="section-title">Développement &amp; Applications</h2>
+
+          <div class="gallery">
+
+            <!-- ===== HOUSELINK : carte principale (sur toute la largeur) ===== -->
+            <article class="gallery-card featured-card">
+              <div class="gallery-image-box">
+                <!-- À remplacer par : images/houselink/houselink.jpg -->
+              <img src="images/Screenshot 2026-11-27 at 20.30.40.png" alt="Image principale de l'application HouseLink" class="gallery-image">
+              </div>
+
+              <div class="gallery-body">
+                <span class="badge">Projet de Fin d'Études · ISIMS Sfax · 2025 – 2026</span>
+                <h3>HouseLink</h3>
+                <p>Application mobile de logement étudiant et de colocation.</p>
+
+                <h4>Objectif</h4>
+                <p>Faciliter la recherche et la réservation de logements étudiants, et simplifier la colocation.</p>
+
+                <h4>Fonctionnalités principales</h4>
+                <ul class="flower-list">
+                  <li>Recherche de logements avec filtres avancés</li>
+                  <li>Annonces avec détails et photos</li>
+                  <li>Gestion des réservations</li>
+                  <li>Mise en relation entre colocataires</li>
+                  <li>Profils étudiants et messagerie en temps réel</li>
+                  <li>Recommandations basées sur l'intelligence artificielle</li>
+                </ul>
+
+                <h4>Mon rôle</h4>
+                <p>Design UI/UX sur Figma (wireframes, prototypes, design system), développement du frontend mobile en Flutter/Dart et intégration avec le backend.</p>
+
+                <h4>Technologies</h4>
+                <ul class="tags">
+                  <li>Flutter</li>
+                  <li>Dart</li>
+                  <li>Node.js</li>
+                  <li>Strapi</li>
+                  <li>MySQL</li>
+                  <li>Firebase / Firestore</li>
+                  <li>REST API</li>
+                  <li>Figma</li>
+                </ul>
+
+                <h4>Captures d'écran</h4>
+                <!-- Petite galerie : cliquez sur une image pour l'ouvrir en grand -->
+              <div class="thumbnails">
+                <!-- À remplacer par : images/houselink/houselink-1.jpg -->
+                <a href="images/house2.png" target="_blank">
+                  <img src="images/house2.png" alt="Écran d'accueil">
+                </a>
+                <!-- À remplacer par : images/houselink/houselink-2.jpg -->
+                <a href="images/house3.png" target="_blank">
+                  <img src="images/house3.png" alt="Recherche et filtres">
+                </a>
+                <!-- À remplacer par : images/houselink/houselink-3.jpg -->
+                <a href="images/house4.png" target="_blank">
+                  <img src="images/house4.png" alt="Détail d'un logement">
+                </a>
+                <!-- À remplacer par : images/houselink/houselink-4.jpg -->
+                <a href="images/house5.png" target="_blank">
+                  <img src="images/house5.png" alt="Réservations">
+                </a>
+              </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ========== B. UI/UX DESIGN ========== -->
+        <section class="project-category" data-category="uiux">
+          <h2 class="section-title">UI/UX Design</h2>
+
+          <div class="gallery">
+
+          <!-- ===== Carte UI/UX : copiez ce bloc pour ajouter un projet ===== -->
+          <article class="gallery-card">
+            <div class="gallery-image-box">
+              <!-- À remplacer par : images/uiux/chatbot-ui.jpg -->
+              <img src="images/chatbot.png" alt="Interface d'un chatbot" class="gallery-image" >
+            </div>
+            <div class="gallery-body">
+              <span class="badge">Chatbot UI</span>
+              <h3>Interface d'un chatbot</h3>
+              <p>Conception de l'interface d'un chatbot.</p>
+              <!-- Outils utilisés (à ajouter si besoin) :
+              <ul class="tags"><li>Figma</li></ul> -->
+              <div class="thumbnails">
+                <!-- À remplacer par : images/uiux/chatbot-ui-1.jpg -->
+                <a href="images/home.png" target="_blank">
+                  <img src="images/home.png" alt="Écran du chatbot 1">
+                </a>
+                <!-- À remplacer par : images/uiux/chatbot-ui-2.jpg -->
+                <a href="images/video.png" target="_blank">
+                  <img src="images/video.png" alt="Écran du chatbot 2">
+                </a>
+                
+                <!-- À remplacer par : images/uiux/chatbot-ui-3.jpg -->
+                <a href="images/text.png" target="_blank">
+                  <img src="images/text.png" alt="Écran du chatbot 3">
+                </a>
+                 <a href="images/img.png" target="_blank">
+                  <img src="images/img.png" alt="Écran du chatbot 3">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== Carte UI/UX : copiez ce bloc pour ajouter un projet ===== -->
+          <article class="gallery-card">
+            <div class="gallery-image-box">
+              <!-- À remplacer par : images/uiux/restaurant-ui.jpg -->
+              <img src="images/res1.png" alt="Interface d'une application de restaurant" class="gallery-image">
+            </div>
+            <div class="gallery-body">
+              <span class="badge">Restaurant App</span>
+              <h3>Application de restaurant</h3>
+              <p>Conception de l'interface d'une application de restaurant.</p>
+              <!-- Outils utilisés (à ajouter si besoin) :
+              <ul class="tags"><li>Figma</li></ul> -->
+              <div class="thumbnails">
+                <!-- À remplacer par : images/uiux/restaurant-ui-1.jpg -->
+                <a href="images/res2.png" target="_blank">
+                  <img src="images/res2.png" alt="Écran du restaurant 1">
+                </a>
+                <!-- À remplacer par : images/uiux/restaurant-ui-2.jpg -->
+                <a href="images/res3.png" target="_blank">
+                  <img src="images/res3.png" alt="Écran du restaurant 2">
+                </a>
+                 <a href="images/ress.png" target="_blank">
+                  <img src="images/ress.png" alt="Écran du restaurant 3">
+                </a>
+                <!-- À remplacer par : images/uiux/restaurant-ui-3.jpg -->
+                <a href="images/res4.png" target="_blank">
+                  <img src="images/res4.png" alt="Écran du restaurant 3">
+                </a>
+  
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== Carte UI/UX : copiez ce bloc pour ajouter un projet ===== -->
+          <article class="gallery-card">
+            <div class="gallery-image-box">
+              <!-- À remplacer par : images/uiux/mobile-ui.jpg -->
+              <img src="images/web1.png" alt="Interfaces web" class="gallery-image">
+            </div>
+            <div class="gallery-body">
+              <span class="badge">Web Interface</span>
+              <h3>Interfaces web</h3>
+              <p>Conception d'interfaces pour sites web.</p>
+              <div class="thumbnails">
+                <!-- À remplacer par : images/uiux/chatbot-ui-1.jpg -->
+                <a href="images/web5.png" target="_blank">
+                  <img src="images/web5.png" alt="Écran du chatbot 1">
+                </a>
+                <!-- À remplacer par : images/uiux/chatbot-ui-2.jpg -->
+                <a href="images/web4.png" target="_blank">
+                  <img src="images/web4.png" alt="Écran du chatbot 2">
+                </a>
+                
+                <!-- À remplacer par : images/uiux/chatbot-ui-3.jpg -->
+                <a href="images/web3.png" target="_blank">
+                  <img src="images/web3.png" alt="Écran du chatbot 3">
+                </a>
+                 <a href="images/web2.png" target="_blank">
+                  <img src="images/web2.png" alt="Écran du chatbot 3">
+                </a>
+              </div>
+            </div>
+            </div>
+          </article>
+
+          
+
+            
+
+        <!-- ========== C. DESIGN GRAPHIQUE & IDENTITÉS VISUELLES ========== -->
+        <section class="project-category" data-category="graphic">
+          <h2 class="section-title">Design Graphique &amp; Identités visuelles</h2>
+
+          <p class="about-text">Chartes graphiques complètes réalisées pour des marques : logo, couleurs, typographie et déclinaisons.</p>
+
+          <div class="gallery">
+
+            <!-- ===== Charte graphique n°1 : copiez ce bloc pour en ajouter une ===== -->
+            <article class="gallery-card featured-card">
+              <div class="gallery-image-box">
+                <!-- À remplacer par : images/graphic-design/charte-1.jpg -->
+              <img src="images/logo org.png" alt="Charte graphique n°1 — image principale" class="gallery-image">
+              </div>
+              <div class="gallery-body">
+                <span class="badge">Charte graphique complète</span>
+                <h3>Original</h3>
+                <p class="placeholder"><b>Original </b> est une boutique spécialisée dans la vente de cadeaux originaux et personnalisés pour toutes les occasions.</p>
+
+                <h4>Contenu de la charte</h4>
+                <!-- Adaptez cette liste au contenu réel de votre charte -->
+                <ul class="tags">
+                  <li>Logo</li>
+                  <li>Palette de couleurs</li>
+                  <li>Typographie</li>
+                  <li>Cartes de visite</li>
+                  <li>Déclinaisons et supports</li>
+                </ul>
+
+                <h4>Aperçu de la charte</h4>
+              <div class="thumbnails">
+                <!-- À remplacer par : images/graphic-design/charte-1-1.jpg -->
+                 <a href="images/org2.png" target="_blank">
+                  <img src="images/org2.png" alt="Typographie">
+                </a>
+                
+                <!-- À remplacer par : images/graphic-design/charte-1-2.jpg -->
+                <a href="images/org3.png" target="_blank">
+                  <img src="images/org3.png" alt="Palette de couleurs">
+                </a>
+                <!-- À remplacer par : images/graphic-design/charte-1-3.jpg -->
+                <a href="images/org1.png" target="_blank">
+                  <img src="images/org1.png" alt="Logo">
+                </a>
+                </a>
+                <!-- À remplacer par : images/graphic-design/charte-1-4.jpg -->
+                <a href="images/org4.png" target="_blank">
+                  <img src="images/org4.png" alt="Déclinaisons">
+                </a>
+              
+              </div>
+              </div>
+            </article>
+
+            <!-- ===== Charte graphique n°2 : copiez ce bloc pour en ajouter une ===== -->
+            <article class="gallery-card featured-card">
+              <div class="gallery-image-box">
+                <!-- À remplacer par : images/graphic-design/charte-2.jpg -->
+              <img src="images/logo jar.png" alt="Charte graphique n°2 — image principale" class="gallery-image">
+              </div>
+              <div class="gallery-body">
+                <span class="badge">Charte graphique complète</span>
+                <h3>Jardini</h3>
+                <p class="placeholder">Jardini est une société de jardinage et d'aménagement paysager.</p>
+
+                <h4>Contenu de la charte</h4>
+                <!-- Adaptez cette liste au contenu réel de votre charte -->
+                <ul class="tags">
+                  <li>Logo</li>
+                  <li>Palette de couleurs</li>
+                  <li>Typographie</li>
+                  <li>Déclinaisons et supports</li>
+                </ul>
+
+                <h4>Aperçu de la charte</h4>
+              <div class="thumbnails">
+                <!-- À remplacer par : images/graphic-design/charte-2-1.jpg -->
+                <a href="images/jar1.png" target="_blank">
+                  <img src="images/jar1.png" alt="Logo">
+                </a>
+                <!-- À remplacer par : images/graphic-design/charte-2-2.jpg -->
+                <a href="images/flyr jar.jpg" target="_blank">
+                  <img src="images/flyr jar.jpg" alt="Palette de couleurs">
+                </a>
+                <!-- À remplacer par : images/graphic-design/charte-2-3.jpg -->
+                <a href="images/jar3.png" target="_blank">
+                  <img src="images/jar3.png" alt="Typographie">
+                </a>
+                <!-- À remplacer par : images/graphic-design/charte-2-4.jpg -->
+                <a href="images/jar4.png" target="_blank">
+                  <img src="images/jar4.png" alt="Déclinaisons">
+                </a>
+              </div>
+              </div>
+            </article>
+
+            
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <div>
+        <p class="footer-name"><span class="logo-flower">✿</span> Chaima Ajmi</p>
+        <p>Élève ingénieure en Génie Informatique — IIT Sfax</p>
+      </div>
+
+      <div>
+        <p><a href="mailto:ajmichaima83@gmail.com">ajmichaima83@gmail.com</a></p>
+        <p><a href="tel:+21694566102">+216 94 566 102</a></p>
+        <p>Sfax, Tunisie</p>
+      </div>
+
+    </div>
+
+    <p class="footer-copy">© 2026 Chaima Ajmi — Projet Programmation Web I</p>
+  </footer>
+
+  <!-- JavaScript : main.js sert à toutes les pages (menu sur téléphone) -->
+  <script src="js/main.js"></script>
+</body>
+</html>

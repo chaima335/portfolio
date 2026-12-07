@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quiz interactif sur l'informatique et le développement web.">
+  <title>Quiz — Chaima Ajmi</title>
+
+  <!-- Polices Google Fonts : Playfair Display (titres) et Poppins (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ========== EN-TÊTE : logo + navigation ========== -->
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="index.html" class="logo">
+        <span class="logo-flower">✿</span> Chaima Ajmi
+      </a>
+
+      <!-- Bouton du menu, visible seulement sur téléphone -->
+      <button class="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="education.html">Formation</a></li>
+          <li><a href="skills.html">Compétences</a></li>
+          <li><a href="experience.html">Expériences</a></li>
+          <li><a href="events.html">Événements</a></li>
+          <li><a href="projects.html">Projets</a></li>
+          <li><a href="quiz.html" class="active">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="CV.html">CV</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ========== TITRE DE LA PAGE ========== -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Quiz</h1>
+        <p>Testez vos connaissances en informatique et en développement web !</p>
+      </div>
+    </section>
+
+
+    <section class="section">
+      <div class="container">
+
+        <p class="quiz-intro">12 questions · une seule bonne réponse par question · répondez à toutes les questions puis cliquez sur « Valider ».</p>
+
+        <!-- Le résultat s'affiche ici après la validation (caché au départ) -->
+        <div id="quiz-result" class="quiz-result" hidden></div>
+
+        <!-- Les questions sont ajoutées ici par quiz.js -->
+        <div id="quiz-questions"></div>
+
+        <div class="quiz-buttons">
+          <button id="validate-button" class="btn">Valider mes réponses</button>
+          <button id="restart-button" class="btn btn-outline" hidden>Recommencer le quiz</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <div>
+        <p class="footer-name"><span class="logo-flower">✿</span> Chaima Ajmi</p>
+        <p>Élève ingénieure en Génie Informatique — IIT Sfax</p>
+      </div>
+
+      <div>
+        <p><a href="mailto:ajmichaima83@gmail.com">ajmichaima83@gmail.com</a></p>
+        <p><a href="tel:+21694566102">+216 94 566 102</a></p>
+        <p>Sfax, Tunisie</p>
+      </div>
+
+    </div>
+
+    <p class="footer-copy">© 2026 Chaima Ajmi — Projet Programmation Web I</p>
+  </footer>
+
+  <!-- JavaScript : main.js sert à toutes les pages (menu sur téléphone) -->
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

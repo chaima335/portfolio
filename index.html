@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Chaima Ajmi, élève ingénieure en Génie Informatique à l'IIT Sfax.">
+  <title>Accueil — Chaima Ajmi</title>
+
+  <!-- Polices Google Fonts : Playfair Display (titres) et Poppins (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ========== EN-TÊTE : logo + navigation ========== -->
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="index.html" class="logo">
+        <span class="logo-flower">✿</span> Chaima Ajmi
+      </a>
+
+      <!-- Bouton du menu, visible seulement sur téléphone -->
+      <button class="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="education.html">Formation</a></li>
+          <li><a href="skills.html">Compétences</a></li>
+          <li><a href="experience.html">Expériences</a></li>
+          <li><a href="events.html">Événements</a></li>
+          <li><a href="projects.html">Projets</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="CV.html">CV</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ========== SECTION 1 : PRÉSENTATION (HÉRO) ========== -->
+    <section class="hero">
+      <div class="container hero-content">
+
+        <!-- Colonne gauche : texte -->
+        <div class="hero-text">
+          <p class="hero-hello">Bonjour, je suis</p>
+          <h1 class="hero-title">Chaima Ajmi</h1>
+          <p class="hero-role">Élève ingénieure en Génie Informatique · UI/UX Design · Flutter</p>
+
+          <!-- Phrase d'accroche -->
+          <p class="hero-quote">« Je transforme des idées en interfaces élégantes et en applications utiles. »</p>
+
+          <p class="hero-description">
+            Je suis passionnée par le développement mobile, le UI/UX Design, le design graphique
+            et la création d'interfaces modernes et intuitives.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="projects.html" class="btn">Découvrir mon portfolio</a>
+            <a href="contact.html" class="btn btn-outline">Me contacter</a>
+          </div>
+
+          <!-- Contact et réseaux sociaux -->
+          <div class="hero-contact">
+            <a href="mailto:ajmichaima83@gmail.com">✉ ajmichaima83@gmail.com</a>
+            <a href="tel:+21694566102">☎ +216 94 566 102</a>
+            <!-- RÉSEAUX SOCIAUX À COMPLÉTER : retirez les balises de commentaire
+                 et remplacez les adresses par vos vrais profils.
+            <a href="https://www.linkedin.com/in/VOTRE-PROFIL" target="_blank">LinkedIn</a>
+            <a href="https://github.com/VOTRE-PSEUDO" target="_blank">GitHub</a>
+            -->
+          </div>
+        </div>
+
+        <!-- Colonne droite : photo -->
+        <div class="hero-image">
+          <!-- Ajoutez votre photo dans images/profile.jpg,
+               puis remplacez "images/placeholder-profile.svg" par "images/profile.jpg" -->
+          <img src="images/ch.jpg" alt="Photo de Chaima Ajmi" class="profile-photo">
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========== SECTION 2 : À PROPOS ========== -->
+    <section class="section">
+      <div class="container">
+
+        <h2 class="section-title">À propos de moi</h2>
+
+        <p class="about-text">
+          Je suis diplômée d'une Licence en Sciences Informatiques de l'ISIMS Sfax en 2026 et je
+          poursuis actuellement mes études en première année du cycle ingénieur en Génie Informatique
+          à l'Institut International de Technologie (IIT), Sfax.
+        </p>
+
+        <!-- Quatre petites cartes d'informations -->
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Formation actuelle</h3>
+            <p>Cycle ingénieur en Génie Informatique — IIT Sfax</p>
+          </div>
+          <div class="info-card">
+            <h3>Diplôme</h3>
+            <p>Licence en Sciences Informatiques — ISIMS Sfax, 2026</p>
+          </div>
+          <div class="info-card">
+            <h3>Localisation</h3>
+            <p>Sfax, Tunisie</p>
+          </div>
+          <div class="info-card">
+            <h3>Langues</h3>
+            <p>Arabe (maternelle), Français (B2), Anglais (B1)</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========== SECTION 3 : CE QUE JE FAIS ========== -->
+    <section class="section section-pink">
+      <div class="container">
+
+        <h2 class="section-title">Ce que je fais</h2>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon">📱</span>
+            <h3>Développement mobile</h3>
+            <p>Création d'applications mobiles avec Flutter et Dart.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon">🎨</span>
+            <h3>UI/UX Design</h3>
+            <p>Wireframes, prototypes et interfaces intuitives sur Figma.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon">✏️</span>
+            <h3>Design graphique</h3>
+            <p>Logos, chartes graphiques et identités visuelles.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========== SECTION 4 : PROJET PRINCIPAL ========== -->
+    <section class="section">
+      <div class="container">
+
+        <h2 class="section-title">Projet principal</h2>
+
+        <article class="project-card">
+          <div class="project-text">
+            <span class="badge">Projet de Fin d'Études</span>
+            <h3>HouseLink</h3>
+            <p>
+              Application mobile de logement étudiant et de colocation. Elle aide les étudiants
+              à trouver un logement, à le réserver et à trouver des colocataires.
+            </p>
+            <ul class="tags">
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>Node.js</li>
+              <li>MySQL</li>
+              <li>Firebase</li>
+              <li>Figma</li>
+            </ul>
+            <a href="projects.html" class="btn">Découvrir le projet</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ========== SECTION 5 : EXPLORER LE PORTFOLIO ========== -->
+    <section class="section section-pink">
+      <div class="container">
+
+        <h2 class="section-title">Explorer mon portfolio</h2>
+
+        <!-- Chaque carte est un lien vers une page du site -->
+        <div class="links-grid">
+          <a href="education.html" class="link-card">🎓 Formation</a>
+          <a href="skills.html" class="link-card">💡 Compétences</a>
+          <a href="experience.html" class="link-card">📁 Expériences</a>
+          <a href="events.html" class="link-card">📅 Événements</a>
+          <a href="projects.html" class="link-card">🚀 Projets &amp; créations</a>
+          <a href="education.html#certificats" class="link-card">📜 Certificats</a>
+          <a href="quiz.html" class="link-card">❓ Quiz</a>
+          <a href="testimonial.html" class="link-card">💬 Témoignage</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <div>
+        <p class="footer-name"><span class="logo-flower">✿</span> Chaima Ajmi</p>
+        <p>Élève ingénieure en Génie Informatique — IIT Sfax</p>
+      </div>
+
+      <div>
+        <p><a href="mailto:ajmichaima83@gmail.com">ajmichaima83@gmail.com</a></p>
+        <p><a href="tel:+21694566102">+216 94 566 102</a></p>
+        <p>Sfax, Tunisie</p>
+      </div>
+
+    </div>
+
+    <p class="footer-copy">© 2026 Chaima Ajmi — Projet Programmation Web I</p>
+  </footer>
+
+  <!-- JavaScript : main.js sert à toutes les pages (menu sur téléphone) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
