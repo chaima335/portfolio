@@ -1,0 +1,1032 @@
+/* =====================================================
+   STYLE.CSS — Feuille de style commune à toutes les pages
+   Portfolio de Chaima Ajmi
+   ===================================================== */
+
+
+/* ----- 1. VARIABLES : les couleurs du thème -----
+   On les définit une seule fois ici, puis on les utilise
+   partout avec var(--nom). Pour changer une couleur sur
+   tout le site, il suffit de la modifier ici. */
+:root {
+  --rose: #D98FA8;          /* rose principal */
+  --rose-clair: #F5DCE5;    /* rose clair */
+  --rose-pastel: #FCEEF3;   /* rose pastel (fonds de sections) */
+  --bordeaux: #682D48;      /* bordeaux (titres, liens) */
+  --creme: #FFF9F5;         /* fond crème */
+  --blanc: #FFFFFF;
+  --texte: #33232D;         /* couleur du texte */
+
+  --ombre: 0 4px 16px rgba(104, 45, 72, 0.08);   /* ombre légère */
+  --arrondi: 16px;                               /* coins arrondis */
+}
+
+
+/* ----- 2. RÉGLAGES DE BASE ----- */
+
+/* La largeur d'un élément inclut sa bordure et son padding */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--texte);
+  background-color: var(--creme);
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--bordeaux);
+  margin-top: 0;
+}
+
+a {
+  color: var(--bordeaux);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;   /* une image ne dépasse jamais son conteneur */
+}
+
+/* Conteneur centré qui limite la largeur du contenu */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* ----- 3. EN-TÊTE ET NAVIGATION ----- */
+.header {
+  background-color: var(--blanc);
+  box-shadow: var(--ombre);
+  position: sticky;   /* l'en-tête reste visible en haut quand on défile */
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: flex;
+  flex-wrap: wrap;    /* le menu passe sous le logo si l'écran est étroit */
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.logo {
+  white-space: nowrap;   /* le nom reste sur une seule ligne */
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Petite fleur rose : la décoration du portfolio */
+.logo-flower {
+  color: var(--rose);
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;    /* les liens passent à la ligne s'il manque de place */
+  gap: 5px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+/* Lien survolé et lien de la page actuelle */
+.nav-list a:hover,
+.nav-list a.active {
+  background-color: var(--rose-clair);
+}
+
+/* Lien de la page actuelle : en gras en plus du fond rose */
+.nav-list a.active {
+  font-weight: 600;
+}
+
+/* Bouton ☰ du menu : visible seulement sur téléphone (voir partie RESPONSIVE) */
+.menu-button {
+  display: none;
+  padding: 6px 12px;
+  background-color: var(--rose-clair);
+  color: var(--bordeaux);
+  border: none;
+  border-radius: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+/* ----- 4. BOUTONS ----- */
+/* (fonctionne pour les liens <a class="btn"> et les <button class="btn">) */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: var(--rose);
+  color: var(--texte);   /* texte foncé : bien lisible sur le rose */
+  border: 2px solid var(--rose);
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--bordeaux);
+  border-color: var(--bordeaux);
+  color: var(--blanc);
+  transform: translateY(-3px);   /* le bouton monte légèrement */
+}
+
+/* Variante : bouton avec seulement une bordure */
+.btn-outline {
+  background-color: transparent;
+  color: var(--bordeaux);
+}
+
+
+
+/* ----- 5. SECTION HÉRO (présentation) ----- */
+.hero {
+  padding: 70px 0;
+}
+
+/* Deux colonnes : texte à gauche, photo à droite */
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-text {
+  flex: 1;   /* le texte prend toute la place restante */
+}
+
+.hero-hello {
+  color: var(--bordeaux);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.hero-title {
+  font-size: 52px;
+  margin-bottom: 10px;
+}
+
+.hero-role {
+  font-weight: 500;
+  color: var(--bordeaux);
+}
+
+/* Phrase d'accroche */
+.hero-quote {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 20px;
+  color: var(--bordeaux);
+  border-left: 4px solid var(--rose);
+  padding-left: 15px;
+}
+
+.hero-description {
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Liens de contact sous les boutons */
+.hero-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 25px;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+.hero-contact a:hover {
+  text-decoration: underline;
+}
+
+.hero-image {
+  position: relative;   /* sert de repère pour la décoration ::before */
+}
+
+/* Cercle rose décoratif derrière la photo */
+.hero-image::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--rose-clair);
+  z-index: -1;
+}
+
+.profile-photo {
+  display: block;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;    /* la photo remplit le cercle sans être déformée */
+  border-radius: 50%;   /* photo ronde */
+  border: 6px solid var(--blanc);
+  box-shadow: var(--ombre);
+}
+
+
+/* ----- 6. SECTIONS ----- */
+.section {
+  padding: 60px 0;
+}
+
+/* Variante avec un fond rose pastel pour alterner les sections */
+.section-pink {
+  background-color: var(--rose-pastel);
+}
+
+.section-title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+/* Petite fleur décorative avant chaque titre de section */
+.section-title::before {
+  content: "✿ ";
+  color: var(--rose);
+}
+
+
+/* ----- 7. À PROPOS ----- */
+.about-text {
+  max-width: 750px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+/* Grille de 4 cartes d'information */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.info-card {
+  background-color: var(--blanc);
+  padding: 20px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+  border-top: 4px solid var(--rose);
+}
+
+.info-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  margin: 0;
+  font-size: 15px;
+}
+
+
+/* ----- 8. CARTES « CE QUE JE FAIS » ----- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background-color: var(--blanc);
+  padding: 30px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+/* Au survol, la carte monte légèrement */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 36px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  margin: 0;
+}
+
+
+/* ----- 9. PROJET PRINCIPAL ----- */
+.project-card {
+  background-color: var(--blanc);
+  padding: 35px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+  border-left: 6px solid var(--rose);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.project-card h3 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+/* Petite étiquette rose */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: var(--rose-clair);
+  color: var(--bordeaux);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Liste des technologies affichées en étiquettes */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 25px;
+}
+
+.tags li {
+  padding: 4px 12px;
+  border: 1px solid var(--rose);
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+
+/* ----- 10. LIENS VERS LES PAGES ----- */
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.link-card {
+  background-color: var(--blanc);
+  padding: 20px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+  text-align: center;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.link-card:hover {
+  background-color: var(--rose-clair);
+  transform: translateY(-3px);
+}
+
+
+/* ----- 11. PIED DE PAGE ----- */
+.footer {
+  background-color: var(--bordeaux);
+  color: var(--rose-clair);
+  padding: 40px 0 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.footer a {
+  color: var(--blanc);
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  color: var(--blanc);
+}
+
+.footer-copy {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* ----- 12. EN-TÊTE DES PAGES INTÉRIEURES ----- */
+/* Bandeau rose avec le titre de la page (toutes les pages sauf l'accueil) */
+.page-header {
+  background-color: var(--rose-pastel);
+  padding: 50px 0;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.page-header h1::before {
+  content: "✿ ";
+  color: var(--rose);
+}
+
+.page-header p {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Sous-titre à l'intérieur d'une section */
+.subtitle {
+  font-size: 24px;
+  margin: 40px 0 20px;
+}
+
+
+/* ----- 13. TIMELINE (pages Formation et Expériences) ----- */
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 30px;
+  border-left: 3px solid var(--rose-clair);   /* la ligne verticale */
+}
+
+.timeline-item {
+  position: relative;
+  background-color: var(--blanc);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+}
+
+/* Le point rond sur la ligne */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -43px;
+  top: 28px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--rose);
+  border: 4px solid var(--creme);
+}
+
+/* L'étape en cours a un point bordeaux */
+.timeline-item.current::before {
+  background-color: var(--bordeaux);
+}
+
+.timeline-date {
+  color: var(--bordeaux);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.timeline-item h3 {
+  margin: 5px 0;
+}
+
+.timeline-place {
+  margin: 0 0 10px;
+  font-style: italic;
+}
+
+
+/* ----- 14. LISTES ET CARTES SIMPLES ----- */
+/* Liste avec des fleurs à la place des puces */
+.flower-list {
+  list-style: none;
+  padding: 0;
+}
+
+.flower-list li {
+  margin-bottom: 8px;
+}
+
+.flower-list li::before {
+  content: "✿ ";
+  color: var(--rose);
+}
+
+/* Cartes de compétences : alignées à gauche */
+.skill-card {
+  text-align: left;
+}
+
+.skill-card .tags {
+  margin-bottom: 0;
+}
+
+
+/* ----- 15. MESSAGES ET PLACEHOLDERS ----- */
+/* Encadré d'information */
+.notice {
+  background-color: var(--rose-pastel);
+  border-left: 5px solid var(--rose);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.notice p {
+  margin: 0;
+}
+
+/* Texte à compléter plus tard : bordure en pointillés pour bien le repérer */
+.placeholder {
+  border: 2px dashed var(--rose);
+  background-color: var(--blanc);
+  color: var(--bordeaux);
+  font-style: italic;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+
+.placeholder-card {
+  border: 2px dashed var(--rose);
+  box-shadow: none;
+}
+
+
+/* ----- 16. GALERIE DE PROJETS ----- */
+
+/* Boutons de filtre */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.filter-button {
+  padding: 10px 22px;
+  background-color: var(--blanc);
+  color: var(--bordeaux);
+  border: 2px solid var(--rose);
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Bouton survolé et bouton sélectionné (classe "active" ajoutée par main.js) */
+.filter-button:hover,
+.filter-button.active {
+  background-color: var(--rose);
+}
+
+/* Une catégorie de projets */
+.project-category {
+  margin-bottom: 60px;
+}
+
+/* Grille de cartes : 3 colonnes sur ordinateur */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.gallery-card {
+  background-color: var(--blanc);
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+  overflow: hidden;   /* les coins arrondis coupent aussi l'image */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(104, 45, 72, 0.15);
+}
+
+/* Cadre de l'image principale */
+.gallery-image-box {
+  overflow: hidden;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;   /* toutes les images ont la même forme */
+  object-fit: cover;     /* l'image remplit le cadre sans être déformée */
+  transition: transform 0.4s;
+}
+
+/* Au survol, l'image grossit légèrement */
+.gallery-card:hover .gallery-image {
+  transform: scale(1.05);
+}
+
+.gallery-body {
+  padding: 20px;
+}
+
+.gallery-body h3 {
+  font-size: 22px;
+  margin: 12px 0 8px;
+}
+
+.gallery-body h4 {
+  color: var(--bordeaux);
+  margin: 18px 0 6px;
+}
+
+.gallery-body p {
+  margin: 0 0 8px;
+}
+
+/* HouseLink : carte mise en avant sur toute la largeur de la grille */
+.featured-card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* image à gauche, texte à droite */
+}
+
+.featured-card .gallery-image {
+  height: 100%;
+}
+
+/* Petite galerie de captures d'écran */
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.thumbnails img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid var(--rose-clair);
+  transition: border-color 0.3s;
+}
+
+.thumbnails img:hover {
+  border-color: var(--rose);
+}
+
+/* Certificats : l'image entière reste visible (contain), sur un fond rose pâle */
+.certificate-card .gallery-image-box {
+  display: block;   /* le lien <a> se comporte comme un bloc */
+}
+
+.certificate-card .gallery-image {
+  object-fit: contain;
+  background-color: var(--rose-pastel);
+  padding: 10px;
+}
+
+/* Design graphique : images carrées pour mettre les créations en valeur */
+.graphic-card .gallery-image {
+  aspect-ratio: 1 / 1;
+}
+
+
+/* ----- 17. QUIZ ----- */
+.quiz-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.question {
+  background-color: var(--blanc);
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+}
+
+.question h3 {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 18px;
+}
+
+/* Chaque réponse possible */
+.choice {
+  display: block;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border: 2px solid var(--rose-clair);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.choice:hover {
+  background-color: var(--rose-pastel);
+}
+
+/* Couleurs ajoutées par JavaScript après la validation */
+.choice.correct {
+  background-color: #E3F4E8;
+  border-color: #4CA66B;
+}
+
+.choice.wrong {
+  background-color: #FBE4E4;
+  border-color: #D9534F;
+}
+
+.correction {
+  margin: 10px 0 0;
+  font-weight: 600;
+  color: #2E7D4A;
+}
+
+.quiz-buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Résultat du quiz (caché au départ grâce à l'attribut hidden) */
+.quiz-result {
+  text-align: center;
+  background-color: var(--blanc);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+  border-top: 5px solid var(--rose);
+}
+
+.quiz-result.error {
+  border-top-color: #D9534F;
+}
+
+.score {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 40px;
+  color: var(--bordeaux);
+  margin: 0;
+}
+
+
+/* ----- 18. FORMULAIRE DE CONTACT ----- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;   /* colonne d'infos plus étroite que le formulaire */
+  gap: 30px;
+  align-items: start;
+}
+
+/* Colonne des coordonnées : les cartes empilées avec un espace */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form {
+  background-color: var(--blanc);
+  padding: 30px;
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--rose-clair);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  background-color: var(--creme);
+}
+
+/* Champ sélectionné */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--rose);
+}
+
+.form-group textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Message d'erreur sous un champ (rempli par JavaScript) */
+.error-text {
+  color: #C0392B;
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+
+/* Message affiché après l'envoi */
+.form-message {
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.form-message.success {
+  background-color: #E3F4E8;
+  color: #2E7D4A;
+}
+
+.form-message.error {
+  background-color: #FBE4E4;
+  color: #A93226;
+}
+
+
+/* ----- 19. TÉMOIGNAGE ----- */
+.testimonial {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: var(--blanc);
+  padding: 70px 50px 50px;   /* plus d'espace en haut pour le guillemet */
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+}
+
+/* Grand guillemet décoratif */
+.testimonial::before {
+  content: "“";
+  position: absolute;
+  top: 0;
+  left: 20px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 100px;
+  color: var(--rose-clair);
+}
+
+.testimonial h2 {
+  font-size: 22px;
+  margin: 25px 0 10px;
+}
+
+.testimonial-author {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rose-clair);
+  font-weight: 600;
+  color: var(--bordeaux);
+}
+
+
+/* ----- 20. RESPONSIVE : TABLETTE (écrans de 992px ou moins) ----- */
+@media (max-width: 992px) {
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* ----- 21. RESPONSIVE : TÉLÉPHONE -----
+   Les règles ci-dessous s'appliquent seulement si la
+   largeur de l'écran est inférieure ou égale à 768px. */
+@media (max-width: 768px) {
+
+  /* Menu : on affiche le bouton ☰ et on cache les liens */
+  .menu-button {
+    display: block;
+  }
+
+  .nav {
+    width: 100%;   /* le menu passe sous le logo, sur toute la largeur */
+  }
+
+  .nav-list {
+    display: none;
+    flex-direction: column;
+  }
+
+  /* La classe "open" est ajoutée par main.js quand on clique sur ☰ */
+  .nav-list.open {
+    display: flex;
+  }
+
+  /* Héro : la photo passe au-dessus du texte */
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .profile-photo {
+    width: 220px;
+    height: 220px;
+  }
+
+  /* Les grilles passent sur moins de colonnes */
+  .links-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-grid,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-contact {
+    justify-content: center;
+  }
+
+  /* Pages intérieures */
+  .page-header h1 {
+    font-size: 32px;
+  }
+
+  .gallery,
+  .featured-card {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form,
+  .testimonial {
+    padding: 25px;
+  }
+}
